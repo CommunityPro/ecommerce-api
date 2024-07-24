@@ -14,7 +14,6 @@ build-ssr
 coverage
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -25,9 +24,11 @@ coverage
 *.sw?
 
 # variables
-.env
-.env.*
 
 # vitepress
 docs/.vitepress/cache
 package-lock.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
